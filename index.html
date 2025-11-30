@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kathu Creamers — Ice Cream</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="assets/logo.png" alt="Kathu Creamers logo" class="logo" />
+        <h1>Kathu Creamers</h1>
+      </div>
+      <nav class="nav">
+        <a href="#flavours">Flavours</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="menu-btn" class="menu-btn">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h2>Delicious, Fresh & Local</h2>
+        <p>Handmade ice cream made in Kathu — small batches, big flavour.</p>
+        <a class="cta" id="orderNow">Order Now</a>
+      </div>
+    </section>
+
+    <section id="flavours" class="container flavours">
+      <h3>Our Flavours</h3>
+      <div class="cards">
+        <article class="card">
+          <img src="assets/ice-cream-1.jpg" alt="Vanilla" />
+          <h4>OH White</h4>
+          <p>2 ice cream scoop, magnum, white chocolate KitKat, crunchy biscuits.</p>
+          <p>R100.00</p>
+          <button class="order" data-flavour="Vanilla Bean">Order</button>
+        </article>
+
+        <article class="card">
+          <img src="assets/ice-cream-2.jpg" alt="Chocolate" />
+          <h4>OH Brown</h4>
+          <p>2 ice cream scoops (chocolate), magnum, chocolate KitKat, Crunchy biscuits.</p>
+          <p>R100.00</p>
+          <button class="order" data-flavour="Belgian Chocolate">Order</button>
+        </article>
+
+        <article class="card">
+          <img src="https://via.placeholder.com/400x300?text=Waffle sticks" alt="Waffles" />
+          <h4>Waffle sticks</h4>
+          <p>Waffle on a stick, dipped in chocolate sauce of your choice, adding your favorite toppings, Crushed oreos or Sprinkles or mini marshmellows!.</p>
+          <p>COMING SOON!!!</p>
+          <p>R40.00</p>
+          <button class="order" data-flavour="Waffle sticks">Order</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h3>About Kathu Creamers</h3>
+      <p>We are a family-run ice cream maker from Kathu. We use local milk and seasonal fruit. Order for parties, events or just because.</p>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h3>Contact & Orders</h3>
+      <p>Email: <a href="mailto:wsbiyela1991@gmail.com">wsbiyela1991@gmail.com</a></p>
+      <p>Phone: <a href="tel:+27611296885">+27 61 129 6885</a></p>
+      <p>Address: Mapoteng, House no 4292, Mapoteng, Kathu, 8446</p>
+      <p>WEBSITE IS UNDER CONSTRUCTION! WE WILL BE UP AND RUNNING SOON!!!</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Kathu Creamers — Made with ❤ in Kathu</p>
+    </div>
+  </footer>
+
+  <div id="orderModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal" class="close">&times;</span>
+      <h4 id="modalTitle">Place Order</h4>
+      <p id="modalText">Which flavour would you like?</p>
+      <button id="confirmOrder">Confirm</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
